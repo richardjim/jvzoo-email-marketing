@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition-colors duration-200 font-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-300 transition-colors duration-200 font-medium;
+  }
+  
+  .btn-success {
+    @apply bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition-colors duration-200 font-medium;
+  }
+  
+  .btn-danger {
+    @apply bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 transition-colors duration-200 font-medium;
+  }
+  
+  .btn-warning {
+    @apply bg-yellow-500 text-white px-4 py-2 rounded-md hover:bg-yellow-600 transition-colors duration-200 font-medium;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm p-6 border border-gray-200;
+  }
+  
+  .status-badge {
+    @apply inline-flex px-2 py-1 text-xs font-medium rounded-full;
+  }
+  
+  .status-approved {
+    @apply status-badge text-green-600 bg-green-100;
+  }
+  
+  .status-rejected {
+    @apply status-badge text-red-600 bg-red-100;
+  }
+  
+  .status-pending {
+    @apply status-badge text-yellow-600 bg-yellow-100;
+  }
+  
+  .status-processing {
+    @apply status-badge text-blue-600 bg-blue-100;
+  }
+  
+  .status-sent {
+    @apply status-badge text-green-600 bg-green-100;
+  }
+  
+  .status-draft {
+    @apply status-badge text-gray-600 bg-gray-100;
+  }
+  
+  .status-sending {
+    @apply status-badge text-blue-600 bg-blue-100;
+  }
+  
+  .status-failed {
+    @apply status-badge text-red-600 bg-red-100;
+  }
+  
+  .input-field {
+    @apply w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors;
+  }
+  
+  .textarea-field {
+    @apply w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-none;
+  }
+  
+  .select-field {
+    @apply w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors bg-white;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
