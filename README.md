@@ -1,4 +1,4 @@
-# JVZoo Email Marketing
+# Email Marketing
 
 A professional email marketing platform built with React, Restack workflows, and real email APIs for JVZoo marketers and affiliates.
 
